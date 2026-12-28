@@ -48,7 +48,7 @@
     "prettier": "3.10.3",
     "start-server-and-test": "^3.0.13",
     "style-loader": "^4.0.0",
-    "webpack": "^5.114.0",
+    "webpack": "^5.114.4",
     "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.4.1",
     "webpack-merge": "^6.0.1"
